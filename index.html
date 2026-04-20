@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的AI作品集</title>
+    <style>
+        * {box-sizing: border-box; margin: 0; padding: 0;}
+        body {
+            background-color: #0f0f0f;
+            color: #fff;
+            font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem 1rem;
+        }
+        h1 {
+            text-align: center;
+            font-size: 2.2rem;
+            margin-bottom: 2rem;
+            color: #fff;
+        }
+        .section-title {
+            font-size: 1.4rem;
+            margin: 2.5rem 0 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #333;
+            color: #ddd;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+        .card {
+            background: #1a1a1a;
+            border-radius: 12px;
+            overflow: hidden;
+            transition: transform 0.2s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .card img, .card video {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        .card .caption {
+            padding: 12px;
+            font-size: 0.95rem;
+            color: #ccc;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>我的AI作品合集</h1>
+
+        <!-- 1. AI漫剧视频 -->
+        <h2 class="section-title">🎬 AI漫剧视频</h2>
+        <div class="grid">
+            <div class="card">
+                <video controls src="manju1.mp4"></video>
+                <div class="caption">漫剧《XXX》第1集</div>
+            </div>
+            <div class="card">
+                <video controls src="manju2.mp4"></video>
+                <div class="caption">漫剧《XXX》第2集</div>
+            </div>
+        </div>
+
+        <!-- 2. 人物设计 -->
+        <h2 class="section-title">👤 人物设计</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="char1.jpg" alt="人物设计">
+                <div class="caption">角色A - 立绘</div>
+            </div>
+            <div class="card">
+                <img src="char2.png" alt="人物设计">
+                <div class="caption">角色B - 三视图</div>
+            </div>
+        </div>
+
+        <!-- 3. 原画/场景设计 -->
+        <h2 class="section-title">🏞️ 原画/场景设计</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="scene1.jpg" alt="场景原画">
+                <div class="caption">古风场景 - 古镇夜景</div>
+            </div>
+            <div class="card">
+                <img src="scene2.jpg" alt="场景原画">
+                <div class="caption">末世场景 - 废墟基地</div>
+            </div>
+        </div>
+
+        <!-- 4. UI/平面设计 -->
+        <h2 class="section-title">💻 UI/平面设计</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="ui1.jpg" alt="UI设计">
+                <div class="caption">短剧封面设计</div>
+            </div>
+            <div class="card">
+                <img src="ui2.png" alt="平面设计">
+                <div class="caption">海报/宣传图设计</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
